@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "site-seo": {
+      "command": "/absolute/path/site-seo-mcp/.venv/bin/python",
+      "args": ["/absolute/path/site-seo-mcp/server.py", "--allow-host", "example.com"]
+    }
+  }
+}
