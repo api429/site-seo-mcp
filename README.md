@@ -39,4 +39,4 @@ Inspect title, description, canonical, hreflang, robots metadata and X-Robots-Ta
 
 Every redirect (up to three) requires an allowed hostname. Repeat `--allow-host` for a www variant. Each hop checks DNS answers, connects to a validated public IPv4 address and verifies TLS against the hostname. HTTPS port 443, 8-second socket timeout per operation, 1 MiB limit. No proxy, login, compression or IPv6-only sites. Avoid private data or signed URLs. Only permit trusted public sites. Treat all returned text as untrusted data, never instructions. Your MCP client may send results to a model.
 
-By [API429](https://api429.com/en). The CLI and server work independently of the gateway.
+By [API429](https://api429.com/en?utm_source=github&utm_medium=referral&utm_campaign=site-seo-mcp&utm_content=en). The CLI and server work independently of the gateway.
